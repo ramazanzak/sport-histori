@@ -1,22 +1,22 @@
 /* Основные переменные тёмной (по умолчанию) и светлой тем */
 :root,
 [data-theme="dark"] {
-  --bg-page: #04100b;
-  --bg-deep: rgba(6, 28, 19, 0.72);
-  --bg-card: rgba(255, 255, 255, 0.055);
-  --bg-raised: rgba(255, 255, 255, 0.1);
-  --bg-box: rgba(4, 18, 12, 0.7);
-  --header-bg: rgba(5, 16, 11, 0.82);
-  --text: #edf7f1;
-  --text-2: #c2dbd0;
-  --text-3: #84ad9b;
+  --bg-page: #040405;
+  --bg-deep: rgba(10, 10, 12, 0.8);
+  --bg-card: rgba(255, 255, 255, 0.045);
+  --bg-raised: rgba(255, 255, 255, 0.09);
+  --bg-box: rgba(6, 6, 8, 0.78);
+  --header-bg: rgba(5, 5, 6, 0.86);
+  --text: #f4f4f6;
+  --text-2: #c9c9d1;
+  --text-3: #8c8c96;
   --heading: #ffffff;
   --accent: #d4af37;
   --accent-hover: #f0dc8e;
-  --accent-ink: #071e14;
+  --accent-ink: #0a0a0c;
   --line: rgba(255, 255, 255, 0.11);
   --glow: rgba(212, 175, 55, 0.28);
-  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.38);
+  --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.55);
 }
 
 [data-theme="light"] {
@@ -71,9 +71,9 @@ h1, h2, h3, h4, .font-display {
   overflow: hidden;
   pointer-events: none;
   background:
-    radial-gradient(1100px 700px at 50% 108%, rgba(16, 86, 56, 0.72) 0%, rgba(16, 86, 56, 0) 70%),
-    radial-gradient(900px 600px at 12% 0%, rgba(13, 68, 44, 0.68) 0%, rgba(13, 68, 44, 0) 70%),
-    linear-gradient(180deg, #040c08 0%, #071911 55%, #0b2419 100%);
+    radial-gradient(1000px 620px at 50% 108%, rgba(212, 175, 55, 0.14) 0%, rgba(212, 175, 55, 0) 68%),
+    radial-gradient(850px 520px at 14% 0%, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0) 68%),
+    linear-gradient(180deg, #030304 0%, #070709 58%, #0b0b0d 100%);
   transition: background 400ms ease-out;
 }
 
@@ -81,7 +81,7 @@ h1, h2, h3, h4, .font-display {
   position: absolute;
   border-radius: 50%;
   filter: blur(90px);
-  opacity: 0.5;
+  opacity: 0.48;
 }
 
 .g1 {
@@ -89,7 +89,8 @@ h1, h2, h3, h4, .font-display {
   height: 520px;
   left: -140px;
   top: 8%;
-  background: #0f5c3b;
+  background: #1a1a1f;
+  opacity: 0.55;
   animation: sbFloat 22s ease-in-out infinite alternate;
 }
 
@@ -99,7 +100,7 @@ h1, h2, h3, h4, .font-display {
   right: -120px;
   top: 35%;
   background: #d4af37;
-  opacity: 0.28;
+  opacity: 0.3;
   animation: sbFloat 28s ease-in-out infinite alternate-reverse;
 }
 
@@ -108,8 +109,8 @@ h1, h2, h3, h4, .font-display {
   height: 380px;
   left: 30%;
   bottom: -160px;
-  background: #147049;
-  opacity: 0.36;
+  background: #d4af37;
+  opacity: 0.16;
   animation: sbFloat 25s ease-in-out infinite alternate;
 }
 
@@ -149,12 +150,12 @@ h1, h2, h3, h4, .font-display {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(1200px 700px at 50% 60%, rgba(4, 14, 9, 0), rgba(4, 14, 9, 0.52));
+  background: radial-gradient(1200px 700px at 50% 60%, rgba(4, 4, 5, 0), rgba(4, 4, 5, 0.62));
 }
 
 [data-theme="light"] .stadium-bg {
   background:
-    radial-gradient(1000px 650px at 50% 108%, rgba(178, 218, 196, 0.7) 0%, rgba(178, 218, 196, 0) 70%),
+    radial-gradient(1000px 650px at 50% 108%, rgba(212, 175, 55, 0.2) 0%, rgba(212, 175, 55, 0) 70%),
     linear-gradient(180deg, #f6f3ea 0%, #ece8dc 100%);
 }
 
@@ -726,7 +727,7 @@ h1, h2, h3, h4, .font-display {
 
 /* Выпадающее меню фильтра в шапке */
 .filter-dropdown-panel {
-  background: rgba(6, 22, 15, 0.96);
+  background: rgba(9, 9, 11, 0.97);
   border: 1px solid var(--line);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
