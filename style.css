@@ -11,11 +11,11 @@
   --text-2: #cbd6ed;
   --text-3: #90a6d4;
   --heading: #ffffff;
-  --accent: #d4af37;
-  --accent-hover: #f2df91;
-  --accent-ink: #081738;
+  --accent: #22c55e;
+  --accent-hover: #6ee7b7;
+  --accent-ink: #042214;
   --line: rgba(180, 206, 255, 0.14);
-  --glow: rgba(212, 175, 55, 0.32);
+  --glow: rgba(34, 197, 94, 0.34);
   --shadow-card: 0 12px 32px rgba(3, 9, 24, 0.48);
 }
 
@@ -30,11 +30,11 @@
   --text-2: #3b4459;
   --text-3: #636d82;
   --heading: #0b1f4b;
-  --accent: #d4af37;
-  --accent-hover: #e5c65c;
-  --accent-ink: #0b1f4b;
+  --accent: #16a34a;
+  --accent-hover: #4ade80;
+  --accent-ink: #052e16;
   --line: rgba(11, 31, 75, 0.12);
-  --glow: rgba(212, 175, 55, 0.3);
+  --glow: rgba(22, 163, 74, 0.3);
   --shadow-card: 0 8px 26px rgba(11, 31, 75, 0.08);
 }
 
@@ -73,7 +73,7 @@ h1, h2, h3, h4, .font-display {
   background:
     radial-gradient(1100px 700px at 50% 108%, rgba(48, 96, 196, 0.62) 0%, rgba(48, 96, 196, 0) 70%),
     radial-gradient(880px 580px at 12% 0%, rgba(38, 78, 168, 0.58) 0%, rgba(38, 78, 168, 0) 70%),
-    radial-gradient(760px 440px at 86% 24%, rgba(212, 175, 55, 0.14) 0%, rgba(212, 175, 55, 0) 70%),
+    radial-gradient(760px 440px at 86% 24%, rgba(34, 197, 94, 0.16) 0%, rgba(34, 197, 94, 0) 70%),
     linear-gradient(180deg, #060d1f 0%, #0b1938 54%, #132856 100%);
   transition: background 400ms ease-out;
 }
@@ -100,8 +100,8 @@ h1, h2, h3, h4, .font-display {
   height: 520px;
   right: -120px;
   top: 32%;
-  background: #d4af37;
-  opacity: 0.34;
+  background: #22c55e;
+  opacity: 0.32;
   animation: sbFloat 28s ease-in-out infinite alternate-reverse;
 }
 
@@ -126,16 +126,16 @@ h1, h2, h3, h4, .font-display {
   background: conic-gradient(
     from 200deg at 50% -12%,
     transparent 0deg,
-    rgba(255, 233, 160, 0.13) 8deg,
+    rgba(110, 231, 183, 0.14) 8deg,
     transparent 18deg,
     transparent 40deg,
-    rgba(255, 233, 160, 0.09) 48deg,
+    rgba(110, 231, 183, 0.09) 48deg,
     transparent 58deg,
     transparent 100deg,
-    rgba(255, 233, 160, 0.1) 110deg,
+    rgba(110, 231, 183, 0.11) 110deg,
     transparent 120deg,
     transparent 150deg,
-    rgba(255, 233, 160, 0.12) 158deg,
+    rgba(110, 231, 183, 0.13) 158deg,
     transparent 168deg
   );
   animation: sbSway 18s ease-in-out infinite alternate;
@@ -156,7 +156,7 @@ h1, h2, h3, h4, .font-display {
 
 [data-theme="light"] .stadium-bg {
   background:
-    radial-gradient(1000px 650px at 50% 108%, rgba(212, 175, 55, 0.2) 0%, rgba(212, 175, 55, 0) 70%),
+    radial-gradient(1000px 650px at 50% 108%, rgba(22, 163, 74, 0.18) 0%, rgba(22, 163, 74, 0) 70%),
     linear-gradient(180deg, #f6f3ea 0%, #ece8dc 100%);
 }
 
@@ -264,7 +264,7 @@ h1, h2, h3, h4, .font-display {
 }
 
 .theme-switch:hover {
-  border-color: rgba(212, 175, 55, 0.55);
+  border-color: rgba(34, 197, 94, 0.55);
   box-shadow: 0 0 14px var(--glow);
 }
 
@@ -309,7 +309,7 @@ h1, h2, h3, h4, .font-display {
 
 .hero-nav-btn:hover {
   color: var(--accent);
-  border-color: rgba(212, 165, 55, 0.6);
+  border-color: rgba(34, 197, 94, 0.6);
   background: var(--bg-raised);
 }
 
@@ -330,7 +330,7 @@ h1, h2, h3, h4, .font-display {
 }
 
 .hero-preview-card:hover {
-  border-color: rgba(212, 165, 55, 0.45);
+  border-color: rgba(34, 197, 94, 0.45);
 }
 
 .hero-dot {
@@ -344,7 +344,7 @@ h1, h2, h3, h4, .font-display {
 }
 
 .hero-dot:hover {
-  border-color: rgba(212, 165, 55, 0.55);
+  border-color: rgba(34, 197, 94, 0.55);
 }
 
 .hero-dot.is-active {
@@ -374,13 +374,13 @@ h1, h2, h3, h4, .font-display {
 }
 
 .sport-card:hover {
-  border-color: rgba(212, 175, 55, 0.5);
+  border-color: rgba(34, 197, 94, 0.5);
   transform: translateY(-3px);
   box-shadow: var(--shadow-card), 0 0 22px var(--glow);
 }
 
 .sport-card.is-expanded {
-  border-color: rgba(212, 175, 55, 0.75);
+  border-color: rgba(34, 197, 94, 0.75);
   transform: none;
 }
 
@@ -431,7 +431,7 @@ h1, h2, h3, h4, .font-display {
 
 .btn-dark:hover {
   color: var(--heading);
-  border-color: rgba(212, 175, 55, 0.45);
+  border-color: rgba(34, 197, 94, 0.45);
 }
 
 .filter-chip.is-active {
@@ -447,9 +447,9 @@ h1, h2, h3, h4, .font-display {
 }
 
 .tag {
-  background: rgba(212, 175, 55, 0.14);
+  background: rgba(34, 197, 94, 0.14);
   color: var(--accent);
-  border: 1px solid rgba(212, 175, 55, 0.32);
+  border: 1px solid rgba(34, 197, 94, 0.34);
 }
 
 .logo-box {
@@ -610,7 +610,7 @@ h1, h2, h3, h4, .font-display {
   object-fit: cover;
   object-position: center 20%;
   flex-shrink: 0;
-  border: 2px solid rgba(212, 175, 55, 0.75);
+  border: 2px solid rgba(34, 197, 94, 0.75);
   box-shadow: 0 0 16px var(--glow);
 }
 
@@ -619,15 +619,15 @@ h1, h2, h3, h4, .font-display {
 }
 
 .legend-card:hover {
-  border-color: rgba(212, 175, 55, 0.5);
+  border-color: rgba(34, 197, 94, 0.5);
   transform: translateY(-2px);
 }
 
 /* Активная ссылка страницы в шапке и вертикальная лента времени */
 .nav-link-active {
-  background: rgba(212, 175, 55, 0.14);
+  background: rgba(34, 197, 94, 0.14);
   color: var(--accent);
-  border: 1px solid rgba(212, 175, 55, 0.3);
+  border: 1px solid rgba(34, 197, 94, 0.32);
 }
 
 .timeline-track {
@@ -642,7 +642,7 @@ h1, h2, h3, h4, .font-display {
   top: 10px;
   bottom: 10px;
   width: 2px;
-  background: linear-gradient(180deg, var(--accent), rgba(212, 175, 55, 0.15));
+  background: linear-gradient(180deg, var(--accent), rgba(34, 197, 94, 0.15));
   border-radius: 9999px;
 }
 
