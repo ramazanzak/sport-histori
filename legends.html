@@ -108,16 +108,16 @@
       <!-- Навигация и переключатель темы -->
       <div class="flex items-center justify-center gap-1.5 shrink-0 flex-wrap">
         <nav class="flex items-center gap-1 flex-wrap justify-center">
-          <div id="hallHomeMenuWrap" class="relative">
+          <div id="hallHomeMenuWrap" class="relative inline-flex items-center">
+            <a href="index.html" class="hl pl-3 pr-1.5 py-2 rounded-l-lg text-xs font-medium accent-text">Главная</a>
             <button id="hallHomeMenuBtn" type="button" onclick="appLogic.toggleHomeMenu('hallHomeMenu', 'hallHomeMenuBtn', event)"
-              aria-expanded="false" aria-controls="hallHomeMenu"
-              class="hl nav-dropdown-btn px-3 py-2 rounded-lg text-xs font-medium accent-text inline-flex items-center gap-1 cursor-pointer">
-              <span>Главная</span>
+              aria-expanded="false" aria-controls="hallHomeMenu" aria-label="Разделы главной" title="Разделы главной"
+              class="hl nav-dropdown-btn pl-1 pr-2 py-2 rounded-r-lg text-xs font-medium accent-text inline-flex items-center cursor-pointer">
               <svg class="w-3.5 h-3.5 filter-chevron opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M6 9l6 6 6-6"/>
               </svg>
             </button>
-            <div id="hallHomeMenu" class="filter-dropdown-panel hidden absolute left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 mt-2 w-52 rounded-xl p-2 z-50">
+            <div id="hallHomeMenu" class="filter-dropdown-panel hidden absolute top-full left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 mt-2 w-52 rounded-xl p-2 z-50">
               <div class="flex items-center justify-between px-2.5 py-1.5 mb-1 border-bottom-line text-[11px] muted">
                 <span>Разделы главной</span>
                 <a href="index.html" class="accent-text font-medium hover:underline">Открыть</a>
@@ -130,16 +130,16 @@
             </div>
           </div>
           <a href="#hall-of-fame" class="hl nav-link-active px-3 py-2 rounded-lg text-xs font-medium">Зал славы</a>
-          <div id="hallChronMenuWrap" class="relative">
+          <div id="hallChronMenuWrap" class="relative inline-flex items-center">
+            <a href="chronology.html" class="hl pl-3 pr-1.5 py-2 rounded-l-lg text-xs font-medium accent-text">Хронология</a>
             <button id="hallChronMenuBtn" type="button" onclick="appLogic.toggleHomeMenu('hallChronMenu', 'hallChronMenuBtn', event)"
-              aria-expanded="false" aria-controls="hallChronMenu"
-              class="hl nav-dropdown-btn px-3 py-2 rounded-lg text-xs font-medium accent-text inline-flex items-center gap-1 cursor-pointer">
-              <span>Хронология</span>
+              aria-expanded="false" aria-controls="hallChronMenu" aria-label="Разделы хронологии" title="Хронология и рекорды"
+              class="hl nav-dropdown-btn pl-1 pr-2 py-2 rounded-r-lg text-xs font-medium accent-text inline-flex items-center cursor-pointer">
               <svg class="w-3.5 h-3.5 filter-chevron opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M6 9l6 6 6-6"/>
               </svg>
             </button>
-            <div id="hallChronMenu" class="filter-dropdown-panel hidden absolute left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 mt-2 w-56 rounded-xl p-2 z-50">
+            <div id="hallChronMenu" class="filter-dropdown-panel hidden absolute top-full left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 mt-2 w-56 rounded-xl p-2 z-50">
               <div class="flex items-center justify-between px-2.5 py-1.5 mb-1 border-bottom-line text-[11px] muted">
                 <span>Хронология и рекорды</span>
                 <a href="chronology.html" class="accent-text font-medium hover:underline">Открыть</a>
