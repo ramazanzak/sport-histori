@@ -1382,14 +1382,12 @@ const appLogic = {
 
     const card = document.getElementById('heroPreviewCard');
     const nameEl = document.getElementById('heroSportName');
-    const counterEl = document.getElementById('heroSportCounter');
     const yearEl = document.getElementById('heroSportYear');
     const visualEl = document.getElementById('heroSportVisual');
     const statsEl = document.getElementById('heroSportStats');
     const dotsEl = document.getElementById('heroDots');
 
     if (nameEl) nameEl.textContent = sport.name;
-    if (counterEl) counterEl.textContent = `${this.heroSportIndex + 1} / ${SPORTS_DATABASE.length}`;
     if (yearEl) yearEl.textContent = sport.shortYear;
     if (visualEl) visualEl.innerHTML = VISUAL(sport);
     if (statsEl) {
@@ -1907,7 +1905,6 @@ const hallLogic = {
 
   renderLegends() {
     const grid = document.getElementById('hallLegendsGrid');
-    const status = document.getElementById('hallLegendsStatus');
     const countEl = document.getElementById('hallLegendsCount');
     if (!grid) return;
 
@@ -1932,9 +1929,6 @@ const hallLogic = {
     });
 
     if (countEl) countEl.textContent = totalCount;
-
-    const shownCount = groups.reduce((sum, g) => sum + g.legends.length, 0);
-    if (status) status.textContent = `Показано: ${shownCount}`;
 
     if (groups.length === 0) {
       grid.innerHTML = `
@@ -1985,7 +1979,6 @@ const hallLogic = {
 
   renderTimeline() {
     const list = document.getElementById('hallTimelineList');
-    const status = document.getElementById('hallTimelineStatus');
     const countEl = document.getElementById('hallEventsCount');
     if (!list) return;
 
@@ -2009,8 +2002,6 @@ const hallLogic = {
       const hay = `${ev.year} ${ev.title} ${ev.desc} ${ev.sportName}`.toLowerCase();
       return hay.includes(this.searchQuery);
     });
-
-    if (status) status.textContent = `Событий: ${filtered.length}`;
 
     if (filtered.length === 0) {
       list.innerHTML = `
@@ -2238,14 +2229,12 @@ const tournamentsLogic = {
 
   renderTournaments() {
     const grid = document.getElementById('tournamentsGrid');
-    const status = document.getElementById('tournStatus');
     const countEl = document.getElementById('tournTotalCount');
     if (!grid) return;
 
     if (countEl) countEl.textContent = TOURNAMENTS_DATA.length;
     const sportNames = Object.fromEntries(SPORTS_DATABASE.map(s => [s.id, s.name]));
     const filtered = TOURNAMENTS_DATA.filter(item => this.matchesFilter(item, sportNames));
-    if (status) status.textContent = `Турниров: ${filtered.length}`;
 
     if (filtered.length === 0) {
       grid.innerHTML = `
@@ -2277,14 +2266,12 @@ const tournamentsLogic = {
 
   renderDuels() {
     const grid = document.getElementById('duelsGrid');
-    const status = document.getElementById('duelsStatus');
     const countEl = document.getElementById('duelsTotalCount');
     if (!grid) return;
 
     if (countEl) countEl.textContent = ICONIC_DUELS.length;
     const sportNames = Object.fromEntries(SPORTS_DATABASE.map(s => [s.id, s.name]));
     const filtered = ICONIC_DUELS.filter(item => this.matchesFilter(item, sportNames));
-    if (status) status.textContent = `Дуэлей: ${filtered.length}`;
 
     if (filtered.length === 0) {
       grid.innerHTML = `
