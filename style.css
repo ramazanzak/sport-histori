@@ -757,3 +757,74 @@ h1, h2, h3, h4, .font-display {
 .nav-dropdown-btn.is-open .filter-chevron {
   transform: rotate(180deg);
 }
+
+/* Sports magazine theme */
+:root,
+[data-theme="dark"] {
+  --bg-page: #101813;
+  --bg-deep: #17241b;
+  --bg-card: #1c2a20;
+  --bg-raised: #26382b;
+  --bg-box: #142019;
+  --header-bg: #111c15;
+  --text: #edf4ee;
+  --text-2: #ccd9cc;
+  --text-3: #a8bca9;
+  --heading: #fbfff8;
+  --accent: #dafa72;
+  --accent-hover: #ebffa9;
+  --accent-ink: #17210d;
+  --line: #405442;
+  --glow: #dafa7240;
+  --shadow-card: 0 14px 28px #080d0a60;
+}
+
+[data-theme="light"] {
+  --bg-page: #f2f3e9;
+  --bg-deep: #e8eddf;
+  --bg-card: #fcfdf8;
+  --bg-raised: #e2ebd8;
+  --bg-box: #edf1e6;
+  --header-bg: #fcfdf8;
+  --text: #202c22;
+  --text-2: #364739;
+  --text-3: #4e6451;
+  --heading: #152b1d;
+  --accent: #365c33;
+  --accent-hover: #264624;
+  --accent-ink: #fff;
+  --line: #c4d0bf;
+  --glow: #365c3333;
+  --shadow-card: 0 14px 28px #263c2915;
+}
+
+body { background: var(--bg-page); }
+.stadium-bg { display: none; }
+.glass-header {
+  background: var(--header-bg);
+  border-bottom: 3px solid var(--accent);
+  box-shadow: none;
+}
+.logo-box { background: var(--accent); }
+.logo-box svg { stroke: var(--accent-ink); }
+h1, h2, h3, h4, .font-display {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 750;
+  letter-spacing: -0.045em;
+}
+h1 { text-wrap: balance; }
+.glass-panel, .sport-card {
+  border-radius: 12px;
+  border-color: var(--line);
+  background: var(--bg-card);
+}
+.sport-card { border-inline-start: 3px solid var(--accent); }
+.sport-card:hover, .sport-card.is-expanded {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-card);
+}
+.search-input, .btn-dark, .btn-light { border-radius: 6px; }
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
